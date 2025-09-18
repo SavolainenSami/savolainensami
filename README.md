@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+Hei! Olen Sami Savolainen, tieto- ja viestintätekniikan insinööriopiskelija LAB-ammattikorkeakoulussa. GitHub toimii minulle oppimisen, kokeilun ja projektien dokumentoinnin alustana.
+
+Täältä löydät harjoitustöitä, kouluprojekteja ja omia kokeiluja eri teknologioiden parissa. Tavoitteenani on kehittää osaamistani ja rakentaa portfoliota, joka kertoo matkastani IT-alalle.
+
+
 <!--
 **SavolainenSami/savolainensami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
